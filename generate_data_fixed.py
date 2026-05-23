@@ -1,0 +1,186 @@
+# -*- coding: utf-8 -*-
+"""
+CircleUp - Synthetic Data Generator v3.1 Fixed
+Run:
+    python generate_data_fixed.py
+"""
+
+import json
+import random
+from datetime import datetime, timedelta
+from pathlib import Path
+
+import pandas as pd
+from faker import Faker
+
+fake = Faker()
+random.seed(42)
+OUTPUT_DIR = Path(__file__).resolve().parent
+
+INTERESTS = [
+    "Python", "AI", "Design", "Music", "Blockchain", "Marketing",
+    "Photography", "Data Science", "Web Dev", "Mobile Dev",
+    "Cybersecurity", "Gaming", "Business", "Finance", "Health", "Art",
+    "Writing", "Education",
+]
+
+HOBBIES = [
+    "Running", "Reading", "Gaming", "Cooking", "Traveling", "Football",
+    "Swimming", "Yoga", "Drawing", "Photography",
+]
+
+CITIES = ["Cairo", "Alexandria", "Giza", "Mansoura", "Tanta", "Aswan", "Luxor", "Hurghada"]
+EVENT_TYPES = ["workshop", "conference", "meetup", "bootcamp"]
+TOPICS = [
+    "Python", "AI", "Design", "Music", "Blockchain", "Marketing", "Photography",
+    "Data Science", "Web Dev", "Cybersecurity", "Business", "Finance", "Health", "Art",
+]
+LEVELS = ["beginner", "intermediate", "advanced"]
+DEV_TAGS = ["certification", "hands_on", "networking", "interactive"]
+
+GROWTH_VALUE = {
+    "bootcamp": 1.00,
+    "workshop": 0.85,
+    "conference": 0.55,
+    "meetup": 0.30,
+    "other": 0.20,
+}
+
+
+def dev_score(etype: str, has_certification: int, speaker_reputation: float, peer_attendance_score: float) -> float:
+    """Updated formula: 0.40 growth + 0.30 certificate + 0.20 speaker + 0.10 peer."""
+    growth = GROWTH_VALUE.get(etype, GROWTH_VALUE["other"])
+    score = (
+        0.40 * growth
+        + 0.30 * has_certification
+        + 0.20 * speaker_reputation
+        + 0.10 * peer_attendance_score
+    )
+    return round(score * 100, 1)
+
+
+print("Generating users...")
+users = []
+for i in range(5000):
+    users.append({
+        "user_id": i + 1,
+        "name": fake.name(),
+        "email": fake.email(),
+        "city": random.choice(CITIES),
+        "interests": json.dumps(random.sample(INTERESTS, random.randint(2, 5)), ensure_ascii=False),
+        "hobbies": json.dumps(random.sample(HOBBIES, random.randint(1, 3)), ensure_ascii=False),
+        "experience_level": random.choice(LEVELS),
+        "goals": json.dumps(random.sample(["learning", "career", "social", "networking"], 2), ensure_ascii=False),
+        "joined_at": fake.date_time_between(start_date="-2y", end_date="now").isoformat(),
+    })
+
+users_df = pd.DataFrame(users)
+users_df.to_csv(OUTPUT_DIR / "users.csv", index=False, encoding="utf-8-sig")
+print(f"  OK: {len(users_df):,} users saved -> users.csv")
+
+print("Generating events...")
+events = []
+now = datetime.now()
+for i in range(1000):
+    etype = random.choice(EVENT_TYPES)
+    topic = random.choice(TOPICS)
+    price = 0 if random.random() < 0.4 else round(random.uniform(50, 500), 2)
+    dev_tags = random.sample(DEV_TAGS, random.randint(0, 2))
+    has_cert = 1 if "certification" in dev_tags else 0
+    speaker_rep = round(random.uniform(0.30, 1.00), 2)
+    peer_score = round(random.uniform(0.30, 1.00), 2)
+    status = random.choices(["published", "completed", "cancelled"], weights=[50, 40, 10])[0]
+
+    if status == "published":
+        event_date = fake.date_time_between(start_date="+1d", end_date="+3m")
+    elif status == "completed":
+        event_date = fake.date_time_between(start_date="-1y", end_date="-1d")
+    else:
+        event_date = fake.date_time_between(start_date="-3m", end_date="+3m")
+
+    events.append({
+        "event_id": i + 1,
+        "title": f"{topic} {etype.title()} - {fake.city()}",
+        "type": etype,
+        "topic": topic,
+        "tags": json.dumps([topic] + random.sample(INTERESTS, 2), ensure_ascii=False),
+        "city": random.choice(CITIES),
+        "is_online": random.random() < 0.25,
+        "audience_level": random.choice(LEVELS),
+        "price": price,
+        "capacity": random.choice([50, 100, 200, None]),
+        "developmental_tags": json.dumps(dev_tags, ensure_ascii=False),
+        "has_certification": has_cert,
+        "is_hands_on": 1 if "hands_on" in dev_tags else 0,
+        "has_networking": 1 if "networking" in dev_tags else 0,
+        "speaker_reputation": speaker_rep,
+        "peer_attendance_score": peer_score,
+        "developmental_score": dev_score(etype, has_cert, speaker_rep, peer_score),
+        "event_date": event_date.isoformat(),
+        "status": status,
+    })
+
+events_df = pd.DataFrame(events)
+events_df.to_csv(OUTPUT_DIR / "events.csv", index=False, encoding="utf-8-sig")
+print(f"  OK: {len(events_df):,} events saved -> events.csv")
+
+print("Generating interactions...")
+interactions = []
+for user in users:
+    uid = user["user_id"]
+    u_interests = json.loads(user["interests"])
+    u_city = user["city"]
+    num_interactions = random.randint(3, 15)
+    seen_events = random.sample(range(1, 1001), num_interactions)
+
+    for eid in seen_events:
+        event = events[eid - 1]
+        e_tags = json.loads(event["tags"])
+        match = len(set(u_interests) & set(e_tags))
+        same_city = u_city == event["city"]
+        p_positive = min(0.30 + (match * 0.20) + (0.10 if same_city else 0), 0.95)
+        interested = 1 if random.random() < p_positive else 0
+
+        action = "none"
+        rating = None
+        attended = 0
+        saved = 0
+        cancelled = 0
+
+        if interested:
+            action = random.choices(["registered", "saved", "registered"], weights=[50, 20, 30])[0]
+            if action == "registered":
+                attended = 1 if random.random() < 0.7 else 0
+                cancelled = 1 if (not attended and random.random() < 0.3) else 0
+                if attended:
+                    rating = random.choices([3, 4, 5], weights=[10, 40, 50])[0]
+            elif action == "saved":
+                saved = 1
+        else:
+            action = random.choices(["not_interested", "none"], weights=[30, 70])[0]
+            if action == "not_interested":
+                rating = random.choices([1, 2], weights=[50, 50])[0]
+
+        interactions.append({
+            "user_id": uid,
+            "event_id": eid,
+            "interested": interested,
+            "action": action,
+            "attended": attended,
+            "saved": saved,
+            "cancelled": cancelled,
+            "rating": rating,
+            "timestamp": fake.date_time_between(start_date="-1y", end_date="now").isoformat(),
+        })
+
+interactions_df = pd.DataFrame(interactions)
+interactions_df.to_csv(OUTPUT_DIR / "interactions.csv", index=False, encoding="utf-8-sig")
+print(f"  OK: {len(interactions_df):,} interactions saved -> interactions.csv")
+
+print("\n" + "=" * 45)
+print("CircleUp Synthetic Dataset - Done!")
+print("=" * 45)
+print(f"  users.csv        -> {len(users_df):,} rows")
+print(f"  events.csv       -> {len(events_df):,} rows")
+print(f"  interactions.csv -> {len(interactions_df):,} rows")
+print(f"\nFiles saved in: {OUTPUT_DIR}")

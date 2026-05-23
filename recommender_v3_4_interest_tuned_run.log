@@ -1,0 +1,119 @@
+============================================================
+CircleUp Recommendation Engine v3.4 Interest-Tuned
+============================================================
+Data folder: /mnt/data
+
+[1/5] Loading data...
+      Users: 5,000 | Events: 1,000 | Interactions: 44,772
+      Eligible published events: 423
+
+[2/5] Building Interest Match matrix...
+      Interest matrix: (5000, 1000)
+      Location boost: city=0.25, online=0.10, cap=0.25
+      Interest+location range: 0.000 -> 0.957
+
+[3/5] Calculating Developmental Scores...
+      Formula used: 0.40 growth + 0.30 certificate + 0.20 speaker + 0.10 peer
+      Dev score range: 0.23 -> 0.98
+
+[4/5] Building Behavioral matrix with time decay + topic propagation...
+      Behavioral matrix: (5000, 1000)
+      Non-zero entries: 4,593,456
+      Behavior terms learned: 18
+
+[5/5] Building Popularity fallback...
+      Popularity range: 0.00 -> 1.00
+
+============================================================
+TESTS - v3.4 Interest-Tuned
+============================================================
+
+Test 1: City Boost - City preference check
+  PASS User #1 | city: Alexandria   | same city in top 5: 4/5
+  PASS User #50 | city: Luxor        | same city in top 5: 3/5
+  PASS User #100 | city: Giza         | same city in top 5: 5/5
+  PASS User #200 | city: Luxor        | same city in top 5: 3/5
+  PASS User #300 | city: Cairo        | same city in top 5: 4/5
+  Result: 5/5 users got >=2 recs from their city
+
+Test 2: Interest Match - Topic relevance check
+  PASS User #1 | Interests: ['Web Dev', 'Data Science']
+       Top 5 topics: ['Data Science', 'Data Science', 'Web Dev', 'Web Dev', 'Design'] | Matched: 4/5
+  PASS User #50 | Interests: ['Health', 'Blockchain', 'Python']
+       Top 5 topics: ['Health', 'Python', 'Health', 'Blockchain', 'Python'] | Matched: 5/5
+  PASS User #200 | Interests: ['Data Science', 'Health', 'Gaming']
+       Top 5 topics: ['Health', 'Data Science', 'Data Science', 'Health', 'Design'] | Matched: 4/5
+
+Test 3: Diversity - max 2 per topic
+  PASS User #1 | Max topic repetition: 2 | Distribution: {'Data Science': 2, 'Web Dev': 2, 'Design': 1, 'Health': 2, 'Business': 1, 'Python': 1, 'Music': 1}
+  PASS User #100 | Max topic repetition: 2 | Distribution: {'Finance': 2, 'Art': 2, 'Music': 2, 'Python': 2, 'Blockchain': 2}
+  PASS User #500 | Max topic repetition: 2 | Distribution: {'Health': 2, 'Cybersecurity': 2, 'Finance': 2, 'Python': 2, 'Design': 2}
+
+Test 4: Seen Filter - No repeated events
+  PASS User #1 | Seen events: 5 | Overlap in recs: 0
+  PASS User #50 | Seen events: 10 | Overlap in recs: 0
+
+Test 5: Cold Start users
+  PASS Cold user #6 -> 5 recommendations
+  PASS Cold user #15 -> 5 recommendations
+  PASS Cold user #27 -> 5 recommendations
+
+Test 6: Nearby Filter
+  PASS User #1 city=Alexandria | All nearby results valid: True
+       Cities: ['Alexandria', 'Alexandria', 'Alexandria', 'Tanta', 'Alexandria', 'Alexandria', 'Alexandria', 'Alexandria', 'Alexandria', 'Luxor']
+
+Test 7: Ranking - Descending order check
+  PASS - All checked users ranked correctly
+
+Test 8: Circle Recommendation (0.70/0.30)
+  User #1 | Hobbies: ["Gaming"] | City: Alexandria
+activity_type       city  interest_match  city_match match_%
+       Gaming      Cairo             1.0         0.0   60.0%
+      Running Alexandria             0.0         1.0   10.0%
+       Python      Cairo             0.0         0.0    0.0%
+     Football      Cairo             0.0         0.0    0.0%
+      Reading     Online             0.0         0.5    0.0%
+
+Test 9: Score Range [0, 1]
+  PASS - All checked scores in [0, 1]
+
+============================================================
+Global Summary Metrics - first 500 users
+============================================================
+ users_evaluated  avg_same_city_in_top5  avg_interest_matches_in_top5  seen_overlap_count diversity_violation_rate cold_start_success_rate  score_min  score_avg  score_max
+             500                   3.53                          4.16                   0                     0.0%                  100.0%     0.1037     0.3762     0.7937
+
+============================================================
+Sample Recommendations - 3 Users
+============================================================
+
+User #1 | Interests: ["Web Dev", "Data Science"] | City: Alexandria | Stage: Warm Start
+                            title       type       city    status  dev_score match_%
+ Data Science Meetup — Floresland     meetup Alexandria published       61.0   58.5%
+ Data Science Meetup — Teresafurt     meetup Alexandria published       32.0   49.5%
+    Web Dev Conference — Leemouth conference Alexandria published       42.4   45.3%
+    Web Dev Meetup — Michellefort     meetup      Cairo published       23.2   37.8%
+Design Bootcamp — Lake Sharonland   bootcamp Alexandria published       58.1   14.4%
+------------------------------------------------------------
+
+User #500 | Interests: ["Finance", "Cybersecurity", "Health", "Python", "Design"] | City: Giza | Stage: Warm Start
+                               title     type  city    status  dev_score match_%
+        Health Meetup — West Gregory   meetup Tanta published       59.8   49.4%
+      Health Bootcamp — North Daniel bootcamp  Giza published       86.1   46.7%
+Cybersecurity Meetup — Port Samantha   meetup  Giza published       31.7   45.5%
+     Finance Workshop — Hodgeborough workshop  Giza published       54.4   37.0%
+  Finance Bootcamp — New Amandaburgh bootcamp  Giza published       90.7   36.7%
+------------------------------------------------------------
+
+User #2500 | Interests: ["Writing", "Music", "Finance", "Education", "Photography"] | City: Alexandria | Stage: Warm Start
+                               title       type       city    status  dev_score match_%
+     Finance Meetup — East Loriburgh     meetup Alexandria published       59.3   37.3%
+  Finance Bootcamp — New Amandaburgh   bootcamp       Giza published       90.7   36.0%
+      Music Bootcamp — Lake Jennifer   bootcamp Alexandria published       62.1   34.0%
+     Music Conference — Port Zachary conference Alexandria published       71.7   31.3%
+Photography Conference — Douglasfort conference Alexandria published       68.2   29.2%
+------------------------------------------------------------
+
+Saved sample recommendations -> /mnt/data/sample_recommendations_fixed.csv (500 rows)
+
+Done! v3.4 interest-tuned is ready.

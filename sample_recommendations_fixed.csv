@@ -1,0 +1,501 @@
+﻿event_id,title,type,topic,city,is_online,status,price,dev_score,final_score,match_%,interest,behavioral,user_id
+448,Data Science Meetup — Floresland,meetup,Data Science,Alexandria,False,published,452.25,61.0,0.5851,58.5%,0.5287,0.9879,1
+407,Data Science Meetup — Teresafurt,meetup,Data Science,Alexandria,True,published,203.96,32.0,0.4947,49.5%,0.4363,1.0,1
+14,Web Dev Conference — Leemouth,conference,Web Dev,Alexandria,False,published,0.0,42.4,0.4529,45.3%,0.3817,0.9879,1
+263,Web Dev Meetup — Michellefort,meetup,Web Dev,Cairo,False,published,0.0,23.2,0.3781,37.8%,0.3037,0.9879,1
+652,Design Bootcamp — Lake Sharonland,bootcamp,Design,Alexandria,True,published,0.0,58.1,0.1442,14.4%,0.4161,0.9879,1
+312,Python Bootcamp — Johnsonview,bootcamp,Python,Aswan,True,published,220.92,54.7,0.5292,52.9%,0.5552,0.3309,2
+324,Python Conference — Port Reneeside,conference,Python,Alexandria,False,published,283.01,70.6,0.4471,44.7%,0.4926,0.0001,2
+769,Music Bootcamp — Kathleenton,bootcamp,Music,Giza,True,published,408.04,52.2,0.4142,41.4%,0.3965,0.4963,2
+377,Music Meetup — Richardsonstad,meetup,Music,Mansoura,True,published,0.0,36.2,0.404,40.4%,0.3709,0.6654,2
+230,Health Meetup — West Gregory,meetup,Health,Tanta,True,published,305.68,59.8,0.3736,37.4%,0.4111,0.0001,2
+166,Marketing Workshop — Angelaport,workshop,Marketing,Hurghada,False,published,335.87,92.4,0.4861,48.6%,0.2904,0.4335,3
+811,Marketing Workshop — Johnside,workshop,Marketing,Hurghada,True,published,110.5,82.9,0.4678,46.8%,0.3716,0.0,3
+382,Finance Workshop — Grayfort,workshop,Finance,Mansoura,False,published,425.24,89.7,0.4517,45.2%,0.3138,0.0001,3
+918,Finance Workshop — North Nicholas,workshop,Finance,Aswan,False,published,428.87,86.4,0.4272,42.7%,0.2792,0.0669,3
+206,Python Workshop — Susanton,workshop,Python,Hurghada,False,published,0.0,83.7,0.42,42.0%,0.2904,0.0001,3
+752,Data Science Workshop — Lauraport,workshop,Data Science,Giza,True,published,0.0,58.0,0.1662,16.6%,0.5225,0.9826,4
+196,Music Bootcamp — Richardborough,bootcamp,Music,Luxor,True,published,0.0,98.3,0.1366,13.7%,0.2855,0.9739,4
+958,AI Bootcamp — Port Tonyville,bootcamp,AI,Luxor,False,published,178.28,55.7,0.127,12.7%,0.3416,0.9739,4
+495,Design Workshop — Fischerburgh,workshop,Design,Luxor,False,published,302.45,52.1,0.1262,12.6%,0.3452,0.9826,4
+421,Design Bootcamp — West Virginia,bootcamp,Design,Luxor,False,published,278.11,65.3,0.1256,12.6%,0.3108,0.9826,4
+652,Design Bootcamp — Lake Sharonland,bootcamp,Design,Alexandria,True,published,0.0,58.1,0.5063,50.6%,0.5337,0.2727,5
+77,Design Meetup — Davidview,meetup,Design,Alexandria,False,published,303.18,31.7,0.4604,46.0%,0.5317,0.0005,5
+921,Python Bootcamp — Williamsview,bootcamp,Python,Cairo,True,published,470.09,64.1,0.393,39.3%,0.4151,0.1226,5
+5,Python Meetup — Port Thomas,meetup,Python,Alexandria,False,published,0.0,62.2,0.3506,35.1%,0.2913,0.6667,5
+380,Photography Bootcamp — New Karenmouth,bootcamp,Photography,Alexandria,False,published,0.0,55.6,0.3201,32.0%,0.3329,0.1226,5
+710,Marketing Workshop — Stephenport,workshop,Marketing,Tanta,True,published,0.0,58.0,0.5587,55.9%,0.561,0.0,6
+34,Python Bootcamp — South Walterton,bootcamp,Python,Tanta,True,published,339.21,65.9,0.3973,39.7%,0.3087,0.0,6
+172,Photography Conference — Lake Shirley,conference,Photography,Tanta,False,published,275.05,33.5,0.3504,35.0%,0.3249,0.0,6
+360,Design Meetup — West Jessicaview,meetup,Design,Tanta,False,published,0.0,24.5,0.3478,34.8%,0.2866,0.0,6
+418,Music Conference — South Lorimouth,conference,Music,Tanta,False,published,305.82,41.4,0.3414,34.1%,0.3089,0.0,6
+767,Data Science Workshop — South Marcus,workshop,Data Science,Hurghada,False,published,0.0,87.8,0.567,56.7%,0.4082,0.658,7
+611,Business Conference — Cliffordborough,conference,Business,Hurghada,False,published,415.54,47.5,0.556,55.6%,0.5295,0.9739,7
+260,Data Science Conference — Lindsayhaven,conference,Data Science,Hurghada,False,published,200.15,68.5,0.5394,53.9%,0.4048,0.9739,7
+980,Business Bootcamp — Port Karenshire,bootcamp,Business,Hurghada,False,published,0.0,61.5,0.5191,51.9%,0.4046,0.9739,7
+589,Finance Conference — North Cynthia,conference,Finance,Luxor,True,published,0.0,46.6,0.5028,50.3%,0.4461,0.9826,7
+351,Photography Bootcamp — Daleton,bootcamp,Photography,Tanta,False,published,259.92,59.8,0.3636,36.4%,0.3082,0.6667,8
+172,Photography Conference — Lake Shirley,conference,Photography,Tanta,False,published,275.05,33.5,0.3118,31.2%,0.3075,0.3333,8
+401,Cybersecurity Meetup — Port Gregoryville,meetup,Cybersecurity,Tanta,False,published,0.0,33.0,0.2999,30.0%,0.339,0.0,8
+677,Cybersecurity Bootcamp — East Larrymouth,bootcamp,Cybersecurity,Cairo,True,published,257.85,64.8,0.1955,19.6%,0.1951,0.0,8
+552,Business Conference — Whitestad,conference,Business,Tanta,False,published,143.79,49.0,0.1839,18.4%,0.6718,0.6667,8
+759,Data Science Conference — Williamschester,conference,Data Science,Tanta,False,published,100.64,35.0,0.5648,56.5%,0.7004,0.3333,9
+725,Data Science Bootcamp — North Courtneyborough,bootcamp,Data Science,Tanta,False,published,223.07,85.9,0.5458,54.6%,0.3813,0.6667,9
+287,Finance Conference — Whitechester,conference,Finance,Tanta,False,published,0.0,71.1,0.4954,49.5%,0.42,0.3333,9
+617,Finance Workshop — Davidchester,workshop,Finance,Tanta,False,published,199.68,83.9,0.4705,47.1%,0.3201,0.3333,9
+39,Web Dev Bootcamp — New Danielle,bootcamp,Web Dev,Tanta,False,published,58.62,60.4,0.4291,42.9%,0.3624,0.3333,9
+601,Blockchain Meetup — North Jonberg,meetup,Blockchain,Mansoura,False,published,339.86,58.0,0.3778,37.8%,0.3718,0.3333,10
+628,Marketing Workshop — Alicialand,workshop,Marketing,Cairo,False,published,0.0,56.7,0.3239,32.4%,0.3081,0.3333,10
+811,Marketing Workshop — Johnside,workshop,Marketing,Hurghada,True,published,110.5,82.9,0.276,27.6%,0.2124,0.5,10
+220,Blockchain Conference — North Scott,conference,Blockchain,Cairo,False,published,0.0,45.8,0.276,27.6%,0.3028,0.0,10
+427,Finance Bootcamp — Pagemouth,bootcamp,Finance,Mansoura,False,published,225.84,92.8,0.144,14.4%,0.4214,0.3333,10
+96,Music Workshop — Petersonview,workshop,Music,Tanta,False,published,100.8,52.5,0.6272,62.7%,0.7188,0.0,11
+196,Music Bootcamp — Richardborough,bootcamp,Music,Luxor,True,published,0.0,98.3,0.5209,52.1%,0.5643,0.0,11
+39,Web Dev Bootcamp — New Danielle,bootcamp,Web Dev,Tanta,False,published,58.62,60.4,0.3888,38.9%,0.429,0.0,11
+751,Web Dev Conference — New Brian,conference,Web Dev,Tanta,True,published,59.9,67.2,0.364,36.4%,0.3952,0.0,11
+364,Art Bootcamp — North Michael,bootcamp,Art,Tanta,False,published,0.0,64.3,0.1216,12.2%,0.4279,0.0,11
+811,Marketing Workshop — Johnside,workshop,Marketing,Hurghada,True,published,110.5,82.9,0.5262,52.6%,0.4436,0.9993,12
+453,Finance Bootcamp — Evelynberg,bootcamp,Finance,Cairo,False,published,208.78,61.6,0.4441,44.4%,0.3584,0.9978,12
+496,Finance Bootcamp — Grayhaven,bootcamp,Finance,Cairo,False,published,302.69,68.7,0.4117,41.2%,0.3153,0.9978,12
+688,Music Workshop — North Mark,workshop,Music,Cairo,False,published,134.63,81.0,0.3971,39.7%,0.2903,0.9995,12
+72,Music Meetup — Kathrynborough,meetup,Music,Cairo,False,published,335.23,27.3,0.3577,35.8%,0.3433,0.5,12
+631,Python Meetup — West Veronicaview,meetup,Python,Giza,False,published,124.25,52.4,0.4809,48.1%,0.5439,0.0,13
+377,Music Meetup — Richardsonstad,meetup,Music,Mansoura,True,published,0.0,36.2,0.372,37.2%,0.3778,0.3333,13
+769,Music Bootcamp — Kathleenton,bootcamp,Music,Giza,True,published,408.04,52.2,0.3667,36.7%,0.4074,0.0,13
+594,Art Workshop — West Richardberg,workshop,Art,Cairo,True,published,0.0,60.3,0.3611,36.1%,0.3276,0.5,13
+414,Art Conference — Matthewland,conference,Art,Cairo,False,published,0.0,44.4,0.3587,35.9%,0.3571,0.3333,13
+766,Art Bootcamp — Anthonyville,bootcamp,Art,Alexandria,False,published,110.46,67.0,0.3748,37.5%,0.4083,0.0,14
+304,Art Workshop — Cainmouth,workshop,Art,Alexandria,False,published,160.45,47.1,0.3611,36.1%,0.4037,0.0,14
+521,Design Workshop — North Erin,workshop,Design,Alexandria,True,published,74.91,61.5,0.3566,35.7%,0.3444,0.3333,14
+514,Design Conference — Smithshire,conference,Design,Alexandria,False,published,0.0,46.2,0.3296,33.0%,0.3666,0.0,14
+300,Finance Bootcamp — Lake Bethborough,bootcamp,Finance,Aswan,False,published,267.34,60.3,0.1229,12.3%,0.3986,0.3333,14
+495,Design Workshop — Fischerburgh,workshop,Design,Luxor,False,published,302.45,52.1,0.4281,42.8%,0.4436,0.0,15
+128,Blockchain Conference — West Jeanneview,conference,Blockchain,Luxor,False,published,258.93,66.5,0.4136,41.4%,0.4167,0.0,15
+373,Photography Bootcamp — New Katelynton,bootcamp,Photography,Giza,False,published,260.4,67.0,0.4118,41.2%,0.3939,0.0,15
+688,Music Workshop — North Mark,workshop,Music,Cairo,False,published,134.63,81.0,0.4056,40.6%,0.3571,0.0,15
+845,Photography Workshop — North Lucasport,workshop,Photography,Cairo,False,published,0.0,56.6,0.3989,39.9%,0.4182,0.0,15
+474,Design Bootcamp — East Brandystad,bootcamp,Design,Mansoura,False,published,375.02,84.7,0.3538,35.4%,0.3271,0.3333,16
+541,Cybersecurity Bootcamp — Bentonberg,bootcamp,Cybersecurity,Mansoura,False,published,0.0,56.2,0.3407,34.1%,0.3284,0.3333,16
+323,Design Meetup — East Jesse,meetup,Design,Mansoura,False,published,356.47,57.0,0.3403,34.0%,0.3275,0.3333,16
+235,Python Bootcamp — Jenniferland,bootcamp,Python,Mansoura,True,published,0.0,93.4,0.3344,33.4%,0.3442,0.0,16
+50,Python Conference — Teresafurt,conference,Python,Mansoura,False,published,253.65,63.8,0.3172,31.7%,0.3412,0.0,16
+57,Design Conference — South Alexandrabury,conference,Design,Cairo,True,published,478.93,77.3,0.5445,54.4%,0.5596,0.3333,17
+179,AI Workshop — Port Kristina,workshop,AI,Cairo,False,published,328.86,79.7,0.5364,53.6%,0.594,0.0,17
+163,AI Meetup — Whiteheadberg,meetup,AI,Cairo,False,published,326.0,28.5,0.3776,37.8%,0.3664,0.5,17
+756,Design Workshop — North Patrickbury,workshop,Design,Cairo,False,published,159.85,61.3,0.3543,35.4%,0.2962,0.6667,17
+677,Cybersecurity Bootcamp — East Larrymouth,bootcamp,Cybersecurity,Cairo,True,published,257.85,64.8,0.282,28.2%,0.2986,0.0,17
+184,Blockchain Bootcamp — Marcusview,bootcamp,Blockchain,Alexandria,False,published,413.18,60.7,0.3403,34.0%,0.37,0.0055,18
+702,Art Workshop — Shermanmouth,workshop,Art,Hurghada,False,published,0.0,78.5,0.3196,32.0%,0.3342,0.0082,18
+261,Blockchain Workshop — East Mitchellfort,workshop,Blockchain,Hurghada,False,published,0.0,62.1,0.317,31.7%,0.2966,0.3338,18
+143,Art Conference — Nathanville,conference,Art,Hurghada,False,published,73.94,37.0,0.3083,30.8%,0.3459,0.0055,18
+236,Design Meetup — Charlesside,meetup,Design,Mansoura,True,published,464.19,29.1,0.1124,11.2%,0.4228,0.3338,18
+407,Data Science Meetup — Teresafurt,meetup,Data Science,Alexandria,True,published,203.96,32.0,0.5428,54.3%,0.5847,0.3333,19
+594,Art Workshop — West Richardberg,workshop,Art,Cairo,True,published,0.0,60.3,0.3996,40.0%,0.4419,0.0,19
+266,Data Science Bootcamp — Jacksonborough,bootcamp,Data Science,Alexandria,True,published,0.0,59.5,0.3953,39.5%,0.3918,0.3333,19
+201,Finance Workshop — South Melissahaven,workshop,Finance,Alexandria,False,published,0.0,88.8,0.3513,35.1%,0.3217,0.3333,19
+359,Finance Meetup — Lake Shannontown,meetup,Finance,Alexandria,True,published,429.48,36.0,0.3257,32.6%,0.3226,0.3333,19
+602,Health Meetup — South Lawrencebury,meetup,Health,Hurghada,True,published,0.0,24.9,0.4714,47.1%,0.4179,0.9614,20
+643,Photography Workshop — Hickmanhaven,workshop,Photography,Cairo,False,published,0.0,50.5,0.4526,45.3%,0.3802,0.9605,20
+622,Health Bootcamp — New Tylerborough,bootcamp,Health,Mansoura,True,published,173.22,56.4,0.4252,42.5%,0.3438,0.9608,20
+145,Blockchain Workshop — South David,workshop,Blockchain,Mansoura,False,published,0.0,79.7,0.4225,42.2%,0.3266,0.9614,20
+92,Photography Conference — Douglasfort,conference,Photography,Alexandria,False,published,0.0,68.2,0.4022,40.2%,0.3093,0.9608,20
+163,AI Meetup — Whiteheadberg,meetup,AI,Cairo,False,published,326.0,28.5,0.4584,45.8%,0.449,0.6029,21
+793,AI Workshop — Shannonburgh,workshop,AI,Hurghada,False,published,0.0,85.2,0.438,43.8%,0.3908,0.6029,21
+928,Python Bootcamp — Hectorton,bootcamp,Python,Hurghada,False,published,0.0,60.4,0.3873,38.7%,0.345,0.6029,21
+206,Python Workshop — Susanton,workshop,Python,Hurghada,False,published,0.0,83.7,0.3833,38.3%,0.3082,0.7353,21
+150,Music Bootcamp — Bridgetville,bootcamp,Music,Hurghada,False,published,0.0,62.5,0.1766,17.7%,0.6408,0.402,21
+962,AI Meetup — Millermouth,meetup,AI,Hurghada,False,published,0.0,34.9,0.5003,50.0%,0.5689,0.0631,22
+877,Business Bootcamp — Baileyport,bootcamp,Business,Alexandria,True,published,423.5,58.0,0.4164,41.6%,0.4067,0.4151,22
+567,Business Bootcamp — Lake Jenniferview,bootcamp,Business,Hurghada,False,published,214.92,66.3,0.3617,36.2%,0.2964,0.7081,22
+811,Marketing Workshop — Johnside,workshop,Marketing,Hurghada,True,published,110.5,82.9,0.3398,34.0%,0.3433,0.0994,22
+156,AI Workshop — Tonyaview,workshop,AI,Hurghada,False,published,436.89,51.7,0.337,33.7%,0.3261,0.338,22
+394,Blockchain Bootcamp — West Abigailchester,bootcamp,Blockchain,Luxor,True,published,79.4,67.8,0.514,51.4%,0.5289,0.3333,23
+772,Blockchain Workshop — South Kathy,workshop,Blockchain,Aswan,False,published,0.0,51.9,0.4871,48.7%,0.5061,0.3333,23
+112,Python Conference — Port Larry,conference,Python,Luxor,True,published,0.0,74.7,0.3721,37.2%,0.4004,0.0,23
+157,Python Conference — Debbieside,conference,Python,Luxor,False,published,194.8,42.0,0.3623,36.2%,0.3628,0.3333,23
+373,Photography Bootcamp — New Katelynton,bootcamp,Photography,Giza,False,published,260.4,67.0,0.3588,35.9%,0.3437,0.3333,23
+793,AI Workshop — Shannonburgh,workshop,AI,Hurghada,False,published,0.0,85.2,0.5402,54.0%,0.5952,0.0,24
+366,Design Bootcamp — South Sharon,bootcamp,Design,Hurghada,False,published,200.49,61.8,0.444,44.4%,0.3699,0.911,24
+156,AI Workshop — Tonyaview,workshop,AI,Hurghada,False,published,436.89,51.7,0.3812,38.1%,0.3422,0.6073,24
+483,Design Bootcamp — Lake Kennethfort,bootcamp,Design,Hurghada,True,published,254.55,66.2,0.3812,38.1%,0.2962,0.8813,24
+235,Python Bootcamp — Jenniferland,bootcamp,Python,Mansoura,True,published,0.0,93.4,0.1535,15.3%,0.4281,0.6073,24
+162,Data Science Workshop — Lake Toddtown,workshop,Data Science,Mansoura,False,published,92.21,46.5,0.5354,53.5%,0.6126,0.0,25
+635,AI Meetup — Coxside,meetup,AI,Mansoura,False,published,0.0,36.3,0.4745,47.4%,0.5458,0.0,25
+566,Art Bootcamp — Brandifurt,bootcamp,Art,Mansoura,False,published,147.03,59.0,0.4708,47.1%,0.5278,0.0,25
+883,Data Science Workshop — Smithshire,workshop,Data Science,Mansoura,False,published,0.0,83.7,0.4385,43.9%,0.4722,0.0166,25
+74,AI Bootcamp — Moralesland,bootcamp,AI,Hurghada,False,published,434.19,64.5,0.4207,42.1%,0.4646,0.0,25
+822,Web Dev Conference — Davidmouth,conference,Web Dev,Tanta,True,published,0.0,37.9,0.6376,63.8%,0.6946,0.3333,26
+827,Web Dev Conference — Mitchellside,conference,Web Dev,Aswan,False,published,183.32,47.6,0.5491,54.9%,0.5829,0.3333,26
+333,Business Workshop — East Nicholas,workshop,Business,Aswan,False,published,0.0,57.6,0.391,39.1%,0.4333,0.0,26
+999,Business Workshop — Martineztown,workshop,Business,Giza,False,published,270.64,85.8,0.3859,38.6%,0.3422,0.5,26
+709,Blockchain Bootcamp — Sarahfort,bootcamp,Blockchain,Aswan,True,published,0.0,93.6,0.358,35.8%,0.3268,0.3337,26
+293,Design Workshop — Lake Casey,workshop,Design,Giza,False,published,96.57,86.4,0.457,45.7%,0.4513,0.6667,27
+688,Music Workshop — North Mark,workshop,Music,Cairo,False,published,134.63,81.0,0.4518,45.2%,0.4143,0.6667,27
+973,Music Bootcamp — Lake Jennifer,bootcamp,Music,Alexandria,False,published,472.18,62.1,0.3919,39.2%,0.345,0.6667,27
+614,Design Conference — New Stacy,conference,Design,Alexandria,True,published,228.6,35.4,0.3887,38.9%,0.3102,0.6667,27
+882,Python Bootcamp — Stewartshire,bootcamp,Python,Alexandria,False,published,0.0,60.2,0.3644,36.4%,0.285,1.0,27
+54,Python Bootcamp — New Rhondaport,bootcamp,Python,Tanta,False,published,0.0,54.6,0.377,37.7%,0.4183,0.0,28
+391,Health Conference — Conniebury,conference,Health,Tanta,False,published,298.76,47.8,0.3491,34.9%,0.3797,0.0679,28
+140,Python Conference — Stevenchester,conference,Python,Tanta,False,published,155.77,45.1,0.3278,32.8%,0.3651,0.0,28
+230,Health Meetup — West Gregory,meetup,Health,Tanta,True,published,305.68,59.8,0.322,32.2%,0.3433,0.0453,28
+166,Marketing Workshop — Angelaport,workshop,Marketing,Hurghada,False,published,335.87,92.4,0.1272,12.7%,0.3813,0.0453,28
+14,Web Dev Conference — Leemouth,conference,Web Dev,Alexandria,False,published,0.0,42.4,0.3771,37.7%,0.4257,0.0,29
+92,Photography Conference — Douglasfort,conference,Photography,Alexandria,False,published,0.0,68.2,0.3381,33.8%,0.3181,0.3333,29
+61,Web Dev Bootcamp — New Bryce,bootcamp,Web Dev,Giza,True,published,225.51,52.5,0.33,33.0%,0.3633,0.0,29
+380,Photography Bootcamp — New Karenmouth,bootcamp,Photography,Alexandria,False,published,0.0,55.6,0.3114,31.1%,0.2937,0.3333,29
+333,Business Workshop — East Nicholas,workshop,Business,Aswan,False,published,0.0,57.6,0.1384,13.8%,0.479,0.3333,29
+848,Web Dev Workshop — North Bethanybury,workshop,Web Dev,Cairo,False,published,0.0,46.1,0.479,47.9%,0.5454,0.0,30
+481,Web Dev Workshop — Tiffanyville,workshop,Web Dev,Cairo,False,published,0.0,51.2,0.4543,45.4%,0.5129,0.0,30
+299,Finance Conference — Susanborough,conference,Finance,Cairo,False,published,0.0,36.6,0.3776,37.8%,0.3389,0.6667,30
+599,Finance Workshop — Henryville,workshop,Finance,Cairo,False,published,56.32,53.6,0.3513,35.1%,0.3427,0.3333,30
+988,Marketing Meetup — New Tylerfurt,meetup,Marketing,Hurghada,True,published,477.84,30.1,0.1405,14.0%,0.6002,0.0,30
+230,Health Meetup — West Gregory,meetup,Health,Tanta,True,published,305.68,59.8,0.3815,38.1%,0.3751,0.3333,31
+54,Python Bootcamp — New Rhondaport,bootcamp,Python,Tanta,False,published,0.0,54.6,0.3753,37.5%,0.3253,0.6667,31
+391,Health Conference — Conniebury,conference,Health,Tanta,False,published,298.76,47.8,0.3438,34.4%,0.3827,0.0,31
+617,Finance Workshop — Davidchester,workshop,Finance,Tanta,False,published,199.68,83.9,0.3282,32.8%,0.297,0.3333,31
+140,Python Conference — Stevenchester,conference,Python,Tanta,False,published,155.77,45.1,0.3059,30.6%,0.3389,0.0,31
+236,Design Meetup — Charlesside,meetup,Design,Mansoura,True,published,464.19,29.1,0.4026,40.3%,0.4187,0.3334,32
+453,Finance Bootcamp — Evelynberg,bootcamp,Finance,Cairo,False,published,208.78,61.6,0.3474,34.7%,0.3332,0.3334,32
+853,Finance Bootcamp — Michaelberg,bootcamp,Finance,Cairo,False,published,0.0,62.4,0.3313,33.1%,0.359,0.0001,32
+57,Design Conference — South Alexandrabury,conference,Design,Cairo,True,published,478.93,77.3,0.3162,31.6%,0.332,0.0001,32
+220,Blockchain Conference — North Scott,conference,Blockchain,Cairo,False,published,0.0,45.8,0.3018,30.2%,0.2881,0.3333,32
+210,Finance Bootcamp — Crystaltown,bootcamp,Finance,Mansoura,False,published,0.0,83.5,0.4437,44.4%,0.3445,1.0,33
+382,Finance Workshop — Grayfort,workshop,Finance,Mansoura,False,published,425.24,89.7,0.44,44.0%,0.3363,1.0,33
+469,Music Bootcamp — West Benjamin,bootcamp,Music,Mansoura,False,published,0.0,59.4,0.4317,43.2%,0.3445,1.0,33
+294,Music Conference — Rickyland,conference,Music,Mansoura,False,published,0.0,41.1,0.3827,38.3%,0.2969,1.0,33
+407,Data Science Meetup — Teresafurt,meetup,Data Science,Alexandria,True,published,203.96,32.0,0.1296,13.0%,0.4072,1.0,33
+715,Data Science Bootcamp — Atkinsonton,bootcamp,Data Science,Giza,False,published,0.0,59.3,0.4256,42.6%,0.4276,0.3373,34
+285,Data Science Meetup — East Jamie,meetup,Data Science,Giza,False,published,0.0,28.8,0.3971,39.7%,0.4567,0.0078,34
+287,Finance Conference — Whitechester,conference,Finance,Tanta,False,published,0.0,71.1,0.3792,37.9%,0.3651,0.337,34
+61,Web Dev Bootcamp — New Bryce,bootcamp,Web Dev,Giza,True,published,225.51,52.5,0.3534,35.3%,0.3897,0.0115,34
+368,Web Dev Conference — Gutierrezmouth,conference,Web Dev,Giza,False,published,0.0,69.9,0.3456,34.6%,0.3706,0.0075,34
+313,Data Science Conference — Henryshire,conference,Data Science,Hurghada,True,published,128.88,39.4,0.4955,49.5%,0.5691,0.0001,35
+27,Data Science Bootcamp — Port Matthew,bootcamp,Data Science,Hurghada,False,published,496.04,57.2,0.4531,45.3%,0.4623,0.3333,35
+928,Python Bootcamp — Hectorton,bootcamp,Python,Hurghada,False,published,0.0,60.4,0.3572,35.7%,0.3911,0.0001,35
+693,Python Workshop — Freyside,workshop,Python,Hurghada,True,published,417.11,53.8,0.324,32.4%,0.3099,0.3333,35
+468,Photography Workshop — North Kelsey,workshop,Photography,Hurghada,True,published,0.0,83.5,0.1494,14.9%,0.5149,0.0003,35
+708,Python Workshop — New Derekport,workshop,Python,Aswan,False,published,274.07,60.7,0.5755,57.6%,0.5158,1.0,36
+519,AI Meetup — Kristinshire,meetup,AI,Aswan,False,published,0.0,64.3,0.5653,56.5%,0.5468,0.6667,36
+709,Blockchain Bootcamp — Sarahfort,bootcamp,Blockchain,Aswan,True,published,0.0,93.6,0.4233,42.3%,0.3595,0.6667,36
+441,AI Bootcamp — Carrieberg,bootcamp,AI,Tanta,True,published,466.82,58.3,0.4213,42.1%,0.3782,0.6667,36
+200,Cybersecurity Workshop — East Franciscostad,workshop,Cybersecurity,Aswan,False,published,216.07,58.2,0.4015,40.1%,0.3091,1.0,36
+792,Finance Conference — West Curtis,conference,Finance,Aswan,False,published,423.89,73.4,0.4774,47.7%,0.5105,0.1226,37
+541,Cybersecurity Bootcamp — Bentonberg,bootcamp,Cybersecurity,Mansoura,False,published,0.0,56.2,0.4683,46.8%,0.509,0.129,37
+194,Cybersecurity Workshop — West Christopherview,workshop,Cybersecurity,Giza,True,published,0.0,53.0,0.4137,41.4%,0.4028,0.4429,37
+196,Music Bootcamp — Richardborough,bootcamp,Music,Luxor,True,published,0.0,98.3,0.3968,39.7%,0.3143,0.7442,37
+722,Music Bootcamp — Brandonborough,bootcamp,Music,Luxor,True,published,0.0,64.8,0.3451,34.5%,0.3153,0.4302,37
+932,Finance Bootcamp — East Lisa,bootcamp,Finance,Mansoura,False,published,123.54,58.3,0.5567,55.7%,0.6301,0.0,38
+402,Cybersecurity Conference — North Emily,conference,Cybersecurity,Mansoura,True,published,0.0,40.0,0.5239,52.4%,0.6109,0.3333,38
+558,Finance Workshop — West Catherine,workshop,Finance,Mansoura,False,published,192.17,88.9,0.5152,51.5%,0.4205,0.0,38
+944,Cybersecurity Workshop — Johnsonfort,workshop,Cybersecurity,Mansoura,False,published,371.06,89.9,0.4842,48.4%,0.3144,0.3333,38
+474,Design Bootcamp — East Brandystad,bootcamp,Design,Mansoura,False,published,375.02,84.7,0.454,45.4%,0.2896,0.3333,38
+128,Blockchain Conference — West Jeanneview,conference,Blockchain,Luxor,False,published,258.93,66.5,0.4376,43.8%,0.4382,0.3333,39
+191,Blockchain Conference — New Rachelbury,conference,Blockchain,Luxor,True,published,0.0,42.5,0.39,39.0%,0.3956,0.3333,39
+196,Music Bootcamp — Richardborough,bootcamp,Music,Luxor,True,published,0.0,98.3,0.3328,33.3%,0.3393,0.0,39
+355,Business Bootcamp — Jamesmouth,bootcamp,Business,Cairo,False,published,0.0,65.9,0.3309,33.1%,0.3564,0.0,39
+136,Business Conference — Tammyhaven,conference,Business,Luxor,False,published,0.0,32.7,0.3292,32.9%,0.3288,0.3333,39
+589,Finance Conference — North Cynthia,conference,Finance,Luxor,True,published,0.0,46.6,0.4311,43.1%,0.3968,0.6668,40
+355,Business Bootcamp — Jamesmouth,bootcamp,Business,Cairo,False,published,0.0,65.9,0.4107,41.1%,0.4518,0.0003,40
+845,Photography Workshop — North Lucasport,workshop,Photography,Cairo,False,published,0.0,56.6,0.3595,36.0%,0.3951,0.0083,40
+299,Finance Conference — Susanborough,conference,Finance,Cairo,False,published,0.0,36.6,0.3543,35.4%,0.3121,0.6586,40
+643,Photography Workshop — Hickmanhaven,workshop,Photography,Cairo,False,published,0.0,50.5,0.3205,32.1%,0.3515,0.0126,40
+529,Design Conference — East Johnview,conference,Design,Luxor,True,published,284.03,46.8,0.4382,43.8%,0.428,0.5,41
+130,Web Dev Meetup — New Katieshire,meetup,Web Dev,Luxor,False,published,0.0,25.0,0.4225,42.2%,0.4904,0.0,41
+848,Web Dev Workshop — North Bethanybury,workshop,Web Dev,Cairo,False,published,0.0,46.1,0.4208,42.1%,0.4758,0.0,41
+741,Design Bootcamp — Scottfurt,bootcamp,Design,Mansoura,False,published,0.0,63.7,0.3994,39.9%,0.3942,0.3333,41
+402,Cybersecurity Conference — North Emily,conference,Cybersecurity,Mansoura,True,published,0.0,40.0,0.3898,39.0%,0.3968,0.3333,41
+81,Data Science Meetup — West Danielland,meetup,Data Science,Mansoura,False,published,0.0,32.8,0.5432,54.3%,0.4938,1.0,42
+162,Data Science Workshop — Lake Toddtown,workshop,Data Science,Mansoura,False,published,92.21,46.5,0.5123,51.2%,0.4489,0.9978,42
+527,Python Conference — Michelleside,conference,Python,Mansoura,False,published,453.15,35.7,0.5066,50.7%,0.4483,1.0,42
+235,Python Bootcamp — Jenniferland,bootcamp,Python,Mansoura,True,published,0.0,93.4,0.4301,43.0%,0.3223,1.0,42
+635,AI Meetup — Coxside,meetup,AI,Mansoura,False,published,0.0,36.3,0.409,40.9%,0.3312,1.0,42
+829,Business Bootcamp — Davisfurt,bootcamp,Business,Mansoura,False,published,0.0,65.0,0.4203,42.0%,0.441,0.1675,43
+639,Data Science Meetup — South Staceyview,meetup,Data Science,Aswan,True,published,276.06,32.1,0.4103,41.0%,0.4716,0.0,43
+986,Data Science Bootcamp — Sotostad,bootcamp,Data Science,Aswan,True,published,130.42,62.7,0.3866,38.7%,0.402,0.1675,43
+98,Business Bootcamp — Clarkberg,bootcamp,Business,Mansoura,True,published,407.94,56.6,0.3803,38.0%,0.4211,0.0,43
+119,Art Meetup — Port Candicefort,meetup,Art,Mansoura,False,published,211.96,59.5,0.3642,36.4%,0.3091,0.6667,43
+767,Data Science Workshop — South Marcus,workshop,Data Science,Hurghada,False,published,0.0,87.8,0.5312,53.1%,0.443,0.0544,44
+27,Data Science Bootcamp — Port Matthew,bootcamp,Data Science,Hurghada,False,published,496.04,57.2,0.5018,50.2%,0.4414,0.6813,44
+375,Blockchain Workshop — Peterburgh,workshop,Blockchain,Hurghada,False,published,252.53,88.5,0.1613,16.1%,0.4092,0.0544,44
+166,Marketing Workshop — Angelaport,workshop,Marketing,Hurghada,False,published,335.87,92.4,0.1483,14.8%,0.25,0.3634,44
+980,Business Bootcamp — Port Karenshire,bootcamp,Business,Hurghada,False,published,0.0,61.5,0.1386,13.9%,0.4088,0.3479,44
+300,Finance Bootcamp — Lake Bethborough,bootcamp,Finance,Aswan,False,published,267.34,60.3,0.5212,52.1%,0.5541,0.2438,45
+88,Health Conference — Adamton,conference,Health,Mansoura,True,published,0.0,36.0,0.4284,42.8%,0.3756,0.8458,45
+237,Art Meetup — East Steven,meetup,Art,Aswan,True,published,150.24,29.8,0.3998,40.0%,0.345,0.8458,45
+898,Health Bootcamp — Port Josephstad,bootcamp,Health,Aswan,False,published,165.64,88.6,0.381,38.1%,0.3451,0.4229,45
+918,Finance Workshop — North Nicholas,workshop,Finance,Aswan,False,published,428.87,86.4,0.3626,36.3%,0.382,0.0,45
+751,Web Dev Conference — New Brian,conference,Web Dev,Tanta,True,published,59.9,67.2,0.4023,40.2%,0.441,0.0,46
+481,Web Dev Workshop — Tiffanyville,workshop,Web Dev,Cairo,False,published,0.0,51.2,0.3698,37.0%,0.4118,0.0,46
+632,Design Conference — Port Lindsayfurt,conference,Design,Hurghada,False,published,0.0,41.3,0.3547,35.5%,0.3314,0.5,46
+8,Design Conference — Williamsbury,conference,Design,Hurghada,False,published,420.98,39.6,0.3276,32.8%,0.3227,0.3333,46
+898,Health Bootcamp — Port Josephstad,bootcamp,Health,Aswan,False,published,165.64,88.6,0.3226,32.3%,0.3328,0.0,46
+639,Data Science Meetup — South Staceyview,meetup,Data Science,Aswan,True,published,276.06,32.1,0.5337,53.4%,0.551,0.5,47
+436,Business Conference — West Diane,conference,Business,Alexandria,False,published,432.23,48.1,0.4359,43.6%,0.4472,0.3334,47
+375,Blockchain Workshop — Peterburgh,workshop,Blockchain,Hurghada,False,published,252.53,88.5,0.4317,43.2%,0.4179,0.3334,47
+697,Data Science Meetup — Simmonsburgh,meetup,Data Science,Alexandria,False,published,0.0,60.5,0.423,42.3%,0.4243,0.3334,47
+16,Blockchain Meetup — Garciaberg,meetup,Blockchain,Mansoura,False,published,391.03,32.5,0.3805,38.0%,0.3902,0.3334,47
+19,AI Bootcamp — New Melissabury,bootcamp,AI,Giza,True,published,0.0,58.9,0.3766,37.7%,0.3707,0.3267,48
+468,Photography Workshop — North Kelsey,workshop,Photography,Hurghada,True,published,0.0,83.5,0.3683,36.8%,0.3461,0.3267,48
+793,AI Workshop — Shannonburgh,workshop,AI,Hurghada,False,published,0.0,85.2,0.3532,35.3%,0.3715,0.0,48
+485,Finance Bootcamp — Peckchester,bootcamp,Finance,Hurghada,False,published,0.0,53.8,0.3331,33.3%,0.3217,0.3267,48
+286,Photography Conference — Littlehaven,conference,Photography,Hurghada,False,published,98.63,39.7,0.3158,31.6%,0.3094,0.3267,48
+957,Data Science Meetup — Ryanshire,meetup,Data Science,Luxor,False,published,261.9,30.4,0.5311,53.1%,0.5716,0.3333,49
+594,Art Workshop — West Richardberg,workshop,Art,Cairo,True,published,0.0,60.3,0.4575,45.8%,0.443,0.5,49
+336,Data Science Workshop — Nelsonshire,workshop,Data Science,Tanta,False,published,0.0,86.7,0.3686,36.9%,0.2982,0.6667,49
+782,Music Meetup — Spencerchester,meetup,Music,Luxor,True,published,339.58,61.3,0.3542,35.4%,0.3416,0.3333,49
+191,Blockchain Conference — New Rachelbury,conference,Blockchain,Luxor,True,published,0.0,42.5,0.3266,32.7%,0.3198,0.3333,49
+602,Health Meetup — South Lawrencebury,meetup,Health,Hurghada,True,published,0.0,24.9,0.4175,41.7%,0.4457,0.2844,50
+112,Python Conference — Port Larry,conference,Python,Luxor,True,published,0.0,74.7,0.358,35.8%,0.3249,0.4302,50
+671,Health Workshop — Catherinebury,workshop,Health,Luxor,False,published,259.79,48.7,0.3576,35.8%,0.3405,0.4266,50
+145,Blockchain Workshop — South David,workshop,Blockchain,Mansoura,False,published,0.0,79.7,0.3373,33.7%,0.3235,0.2365,50
+157,Python Conference — Debbieside,conference,Python,Luxor,False,published,194.8,42.0,0.3313,33.1%,0.3712,0.0,50
+770,Business Bootcamp — Robertburgh,bootcamp,Business,Giza,False,published,285.11,53.4,0.4948,49.5%,0.4712,0.0,51
+448,Data Science Meetup — Floresland,meetup,Data Science,Alexandria,False,published,452.25,61.0,0.4203,42.0%,0.4013,0.0,51
+252,Marketing Meetup — Lake Angela,meetup,Marketing,Hurghada,False,published,166.63,67.0,0.4152,41.5%,0.3709,0.0,51
+694,AI Conference — Cristianton,conference,AI,Giza,False,published,80.49,44.7,0.4122,41.2%,0.3877,0.0,51
+4,Web Dev Meetup — South David,meetup,Web Dev,Hurghada,False,published,0.0,39.4,0.4105,41.1%,0.45,0.0,51
+875,Art Workshop — Parkside,workshop,Art,Tanta,False,published,0.0,52.6,0.4873,48.7%,0.4151,1.0,52
+751,Web Dev Conference — New Brian,conference,Web Dev,Tanta,True,published,59.9,67.2,0.4827,48.3%,0.4011,0.998,52
+364,Art Bootcamp — North Michael,bootcamp,Art,Tanta,False,published,0.0,64.3,0.4621,46.2%,0.3783,0.998,52
+492,Design Meetup — Port Williamshire,meetup,Design,Tanta,True,published,231.36,35.2,0.4498,45.0%,0.381,0.998,52
+54,Python Bootcamp — New Rhondaport,bootcamp,Python,Tanta,False,published,0.0,54.6,0.4459,44.6%,0.3647,0.998,52
+428,Data Science Conference — Mannfurt,conference,Data Science,Cairo,False,published,487.33,69.0,0.6832,68.3%,0.7314,0.3488,53
+715,Data Science Bootcamp — Atkinsonton,bootcamp,Data Science,Giza,False,published,0.0,59.3,0.4963,49.6%,0.4707,0.3703,53
+643,Photography Workshop — Hickmanhaven,workshop,Photography,Cairo,False,published,0.0,50.5,0.4504,45.0%,0.3536,0.9151,53
+468,Photography Workshop — North Kelsey,workshop,Photography,Hurghada,True,published,0.0,83.5,0.4185,41.9%,0.1864,0.6667,53
+287,Finance Conference — Whitechester,conference,Finance,Tanta,False,published,0.0,71.1,0.1555,15.6%,0.4501,0.3488,53
+92,Photography Conference — Douglasfort,conference,Photography,Alexandria,False,published,0.0,68.2,0.4256,42.6%,0.4153,0.3887,54
+643,Photography Workshop — Hickmanhaven,workshop,Photography,Cairo,False,published,0.0,50.5,0.3959,39.6%,0.432,0.083,54
+933,Health Workshop — Andrewtown,workshop,Health,Hurghada,False,published,0.0,48.6,0.3511,35.1%,0.3456,0.333,54
+247,Health Bootcamp — Port Melissaborough,bootcamp,Health,Hurghada,False,published,333.75,56.3,0.3193,31.9%,0.3475,0.0057,54
+166,Marketing Workshop — Angelaport,workshop,Marketing,Hurghada,False,published,335.87,92.4,0.1275,12.7%,0.3428,0.338,54
+824,Python Meetup — Port Lindsay,meetup,Python,Cairo,False,published,0.0,37.5,0.4172,41.7%,0.4767,0.0,55
+54,Python Bootcamp — New Rhondaport,bootcamp,Python,Tanta,False,published,0.0,54.6,0.4076,40.8%,0.4549,0.0,55
+765,Music Conference — Vargaschester,conference,Music,Tanta,True,published,0.0,73.2,0.1368,13.7%,0.4339,0.3333,55
+277,Data Science Conference — North Dustinstad,conference,Data Science,Hurghada,False,published,312.04,70.8,0.1309,13.1%,0.4571,0.0,55
+617,Finance Workshop — Davidchester,workshop,Finance,Tanta,False,published,199.68,83.9,0.125,12.5%,0.3975,0.0,55
+395,AI Bootcamp — South Jason,bootcamp,AI,Giza,False,published,0.0,89.7,0.3683,36.8%,0.3868,0.0,56
+958,AI Bootcamp — Port Tonyville,bootcamp,AI,Luxor,False,published,178.28,55.7,0.365,36.5%,0.4033,0.0,56
+877,Business Bootcamp — Baileyport,bootcamp,Business,Alexandria,True,published,423.5,58.0,0.1318,13.2%,0.4917,0.0,56
+710,Marketing Workshop — Stephenport,workshop,Marketing,Tanta,True,published,0.0,58.0,0.1148,11.5%,0.3425,0.5,56
+34,Python Bootcamp — South Walterton,bootcamp,Python,Tanta,True,published,339.21,65.9,0.1146,11.5%,0.345,0.3333,56
+762,Finance Meetup — Ruizmouth,meetup,Finance,Luxor,False,published,188.74,24.7,0.6104,61.0%,0.7032,0.0889,57
+768,Finance Conference — New Carolynborough,conference,Finance,Luxor,False,published,260.82,41.9,0.4385,43.9%,0.4873,0.0889,57
+722,Music Bootcamp — Brandonborough,bootcamp,Music,Luxor,True,published,0.0,64.8,0.314,31.4%,0.3246,0.0892,57
+404,Cybersecurity Meetup — South Shanefurt,meetup,Cybersecurity,Luxor,False,published,255.34,31.2,0.3008,30.1%,0.2866,0.3998,57
+196,Music Bootcamp — Richardborough,bootcamp,Music,Luxor,True,published,0.0,98.3,0.298,29.8%,0.2856,0.0892,57
+4,Web Dev Meetup — South David,meetup,Web Dev,Hurghada,False,published,0.0,39.4,0.4383,43.8%,0.3654,0.9921,58
+987,Web Dev Bootcamp — Charleston,bootcamp,Web Dev,Hurghada,False,published,315.64,54.9,0.4348,43.5%,0.3975,0.6582,58
+150,Music Bootcamp — Bridgetville,bootcamp,Music,Hurghada,False,published,0.0,62.5,0.4027,40.3%,0.309,0.9921,58
+239,Music Conference — New Jacob,conference,Music,Aswan,False,published,0.0,71.5,0.4013,40.1%,0.3475,0.6582,58
+508,Finance Bootcamp — Ginamouth,bootcamp,Finance,Hurghada,False,published,287.52,63.3,0.396,39.6%,0.3463,0.6571,58
+665,Python Workshop — South Stephaniemouth,workshop,Python,Cairo,False,published,419.02,77.2,0.4372,43.7%,0.2995,0.3191,59
+235,Python Bootcamp — Jenniferland,bootcamp,Python,Mansoura,True,published,0.0,93.4,0.4261,42.6%,0.2061,0.3191,59
+513,Art Meetup — Lambertborough,meetup,Art,Alexandria,False,published,148.76,62.8,0.3924,39.2%,0.2926,0.3286,59
+491,Cybersecurity Conference — East Leonard,conference,Cybersecurity,Luxor,True,published,0.0,46.2,0.3845,38.5%,0.3541,0.3479,59
+364,Art Bootcamp — North Michael,bootcamp,Art,Tanta,False,published,0.0,64.3,0.3798,38.0%,0.3157,0.0002,59
+351,Photography Bootcamp — Daleton,bootcamp,Photography,Tanta,False,published,259.92,59.8,0.317,31.7%,0.3434,0.0,60
+172,Photography Conference — Lake Shirley,conference,Photography,Tanta,False,published,275.05,33.5,0.2733,27.3%,0.3069,0.0,60
+617,Finance Workshop — Davidchester,workshop,Finance,Tanta,False,published,199.68,83.9,0.1132,11.3%,0.25,0.6667,60
+34,Python Bootcamp — South Walterton,bootcamp,Python,Tanta,True,published,339.21,65.9,0.1116,11.2%,0.2853,0.6667,60
+765,Music Conference — Vargaschester,conference,Music,Tanta,True,published,0.0,73.2,0.1079,10.8%,0.25,0.6667,60
+441,AI Bootcamp — Carrieberg,bootcamp,AI,Tanta,True,published,466.82,58.3,0.405,40.5%,0.4042,0.3333,61
+139,AI Conference — Martinezstad,conference,AI,Giza,True,published,437.92,77.3,0.3915,39.2%,0.3539,0.5,61
+119,Art Meetup — Port Candicefort,meetup,Art,Mansoura,False,published,211.96,59.5,0.377,37.7%,0.3244,0.6667,61
+948,Python Conference — Johnsonland,conference,Python,Mansoura,False,published,286.22,71.0,0.3619,36.2%,0.3449,0.3333,61
+50,Python Conference — Teresafurt,conference,Python,Mansoura,False,published,253.65,63.8,0.3493,34.9%,0.3796,0.0,61
+478,Photography Conference — Davidstad,conference,Photography,Giza,True,published,0.0,42.8,0.3373,33.7%,0.3774,0.0032,62
+855,Art Bootcamp — Harrellmouth,bootcamp,Art,Aswan,False,published,0.0,64.1,0.3348,33.5%,0.3617,0.0032,62
+484,Photography Workshop — North Aliceview,workshop,Photography,Aswan,False,published,0.0,46.6,0.3325,33.3%,0.324,0.3364,62
+237,Art Meetup — East Steven,meetup,Art,Aswan,True,published,150.24,29.8,0.2926,29.3%,0.2865,0.335,62
+622,Health Bootcamp — New Tylerborough,bootcamp,Health,Mansoura,True,published,173.22,56.4,0.1122,11.2%,0.3565,0.335,62
+216,Cybersecurity Workshop — Leeview,workshop,Cybersecurity,Mansoura,False,published,0.0,54.8,0.4104,41.0%,0.3681,0.6601,63
+944,Cybersecurity Workshop — Johnsonfort,workshop,Cybersecurity,Mansoura,False,published,371.06,89.9,0.407,40.7%,0.3426,0.6634,63
+681,Photography Workshop — Taylormouth,workshop,Photography,Mansoura,False,published,0.0,59.9,0.4006,40.1%,0.3083,0.9902,63
+961,Photography Conference — North Rebeccaport,conference,Photography,Mansoura,False,published,0.0,41.8,0.3917,39.2%,0.3085,0.9902,63
+558,Finance Workshop — West Catherine,workshop,Finance,Mansoura,False,published,192.17,88.9,0.1323,13.2%,0.2853,0.9902,63
+932,Finance Bootcamp — East Lisa,bootcamp,Finance,Mansoura,False,published,123.54,58.3,0.4281,42.8%,0.4213,0.4097,64
+558,Finance Workshop — West Catherine,workshop,Finance,Mansoura,False,published,192.17,88.9,0.4151,41.5%,0.3945,0.3588,64
+635,AI Meetup — Coxside,meetup,AI,Mansoura,False,published,0.0,36.3,0.3831,38.3%,0.4366,0.0,64
+44,AI Meetup — Perryfort,meetup,AI,Mansoura,False,published,0.0,22.7,0.3251,32.5%,0.3194,0.4097,64
+663,Web Dev Meetup — New Adriantown,meetup,Web Dev,Mansoura,True,published,123.78,30.0,0.3151,31.5%,0.3589,0.0,64
+417,Blockchain Workshop — Espinozaport,workshop,Blockchain,Tanta,False,published,398.31,49.3,0.396,39.6%,0.3078,1.0,65
+21,Blockchain Workshop — Washingtonville,workshop,Blockchain,Tanta,False,published,470.97,54.7,0.3809,38.1%,0.3547,0.5,65
+236,Design Meetup — Charlesside,meetup,Design,Mansoura,True,published,464.19,29.1,0.1468,14.7%,0.4964,1.0,65
+725,Data Science Bootcamp — North Courtneyborough,bootcamp,Data Science,Tanta,False,published,223.07,85.9,0.1353,13.5%,0.3057,1.0,65
+186,Marketing Conference — South Alexisberg,conference,Marketing,Tanta,False,published,84.15,76.9,0.1312,13.1%,0.3076,1.0,65
+367,Data Science Bootcamp — Port Lori,bootcamp,Data Science,Giza,False,published,0.0,63.6,0.626,62.6%,0.5746,0.9987,66
+555,Music Meetup — Laurahaven,meetup,Music,Giza,False,published,481.35,69.4,0.4723,47.2%,0.3873,0.9986,66
+618,Health Conference — Dianestad,conference,Health,Giza,True,published,0.0,39.5,0.4561,45.6%,0.3858,0.9987,66
+752,Data Science Workshop — Lauraport,workshop,Data Science,Giza,True,published,0.0,58.0,0.4373,43.7%,0.3521,0.9995,66
+769,Music Bootcamp — Kathleenton,bootcamp,Music,Giza,True,published,408.04,52.2,0.4326,43.3%,0.35,0.9987,66
+98,Business Bootcamp — Clarkberg,bootcamp,Business,Mansoura,True,published,407.94,56.6,0.457,45.7%,0.5123,0.0041,67
+869,Business Meetup — Karenfort,meetup,Business,Mansoura,False,published,413.01,63.5,0.3955,39.6%,0.4346,0.0041,67
+513,Art Meetup — Lambertborough,meetup,Art,Alexandria,False,published,148.76,62.8,0.3277,32.8%,0.309,0.3333,67
+766,Art Bootcamp — Anthonyville,bootcamp,Art,Alexandria,False,published,110.46,67.0,0.3241,32.4%,0.3476,0.0,67
+381,Python Workshop — Christopherview,workshop,Python,Alexandria,False,published,184.56,85.8,0.1242,12.4%,0.3428,0.3374,67
+285,Data Science Meetup — East Jamie,meetup,Data Science,Giza,False,published,0.0,28.8,0.5114,51.1%,0.4787,0.8494,68
+196,Music Bootcamp — Richardborough,bootcamp,Music,Luxor,True,published,0.0,98.3,0.4756,47.6%,0.4398,0.5161,68
+555,Music Meetup — Laurahaven,meetup,Music,Giza,False,published,481.35,69.4,0.4136,41.4%,0.4034,0.3654,68
+504,Data Science Workshop — Montoyatown,workshop,Data Science,Giza,False,published,193.77,51.4,0.4077,40.8%,0.3866,0.5161,68
+357,Design Bootcamp — West David,bootcamp,Design,Aswan,True,published,0.0,50.2,0.4074,40.7%,0.4324,0.1827,68
+617,Finance Workshop — Davidchester,workshop,Finance,Tanta,False,published,199.68,83.9,0.5083,50.8%,0.5577,0.0007,69
+793,AI Workshop — Shannonburgh,workshop,AI,Hurghada,False,published,0.0,85.2,0.4935,49.4%,0.5394,0.0,69
+713,AI Meetup — Lisamouth,meetup,AI,Hurghada,False,published,0.0,59.0,0.4127,41.3%,0.4583,0.0007,69
+558,Finance Workshop — West Catherine,workshop,Finance,Mansoura,False,published,192.17,88.9,0.3346,33.5%,0.3469,0.0007,69
+166,Marketing Workshop — Angelaport,workshop,Marketing,Hurghada,False,published,335.87,92.4,0.12,12.0%,0.3529,0.0007,69
+716,Design Bootcamp — Matthewville,bootcamp,Design,Aswan,True,published,100.07,67.6,0.4975,49.7%,0.4864,0.5001,70
+521,Design Workshop — North Erin,workshop,Design,Alexandria,True,published,74.91,61.5,0.4569,45.7%,0.4188,0.6667,70
+711,Marketing Bootcamp — Thomasbury,bootcamp,Marketing,Alexandria,False,published,0.0,54.7,0.3782,37.8%,0.3742,0.3334,70
+743,Marketing Workshop — Horneland,workshop,Marketing,Giza,True,published,0.0,54.3,0.2673,26.7%,0.1963,0.6667,70
+944,Cybersecurity Workshop — Johnsonfort,workshop,Cybersecurity,Mansoura,False,published,371.06,89.9,0.1259,12.6%,0.2965,0.6667,70
+964,Health Workshop — Lake Maryburgh,workshop,Health,Cairo,False,published,262.2,57.5,0.3946,39.5%,0.3201,0.3334,71
+328,Health Bootcamp — Edwardview,bootcamp,Health,Cairo,False,published,280.88,52.3,0.3831,38.3%,0.3257,0.3334,71
+995,Python Workshop — Lake Jon,workshop,Python,Cairo,False,published,228.34,89.1,0.1519,15.2%,0.25,0.6667,71
+558,Finance Workshop — West Catherine,workshop,Finance,Mansoura,False,published,192.17,88.9,0.1497,15.0%,0.3396,0.0,71
+941,Web Dev Bootcamp — Emilymouth,bootcamp,Web Dev,Giza,False,published,396.21,60.5,0.1463,14.6%,0.5189,0.0001,71
+326,Blockchain Meetup — South Theodore,meetup,Blockchain,Alexandria,False,published,0.0,30.0,0.6244,62.4%,0.6381,0.6667,72
+61,Web Dev Bootcamp — New Bryce,bootcamp,Web Dev,Giza,True,published,225.51,52.5,0.4816,48.2%,0.4538,0.6667,72
+663,Web Dev Meetup — New Adriantown,meetup,Web Dev,Mansoura,True,published,123.78,30.0,0.4597,46.0%,0.441,0.6667,72
+184,Blockchain Bootcamp — Marcusview,bootcamp,Blockchain,Alexandria,False,published,413.18,60.7,0.4559,45.6%,0.3726,1.0,72
+362,AI Bootcamp — North Dorothy,bootcamp,AI,Alexandria,False,published,0.0,97.4,0.1454,14.5%,0.3264,1.0,72
+765,Music Conference — Vargaschester,conference,Music,Tanta,True,published,0.0,73.2,0.3552,35.5%,0.381,0.0,73
+769,Music Bootcamp — Kathleenton,bootcamp,Music,Giza,True,published,408.04,52.2,0.336,33.6%,0.3707,0.0,73
+172,Photography Conference — Lake Shirley,conference,Photography,Tanta,False,published,275.05,33.5,0.3244,32.4%,0.3226,0.3333,73
+391,Health Conference — Conniebury,conference,Health,Tanta,False,published,298.76,47.8,0.3074,30.7%,0.3391,0.0,73
+351,Photography Bootcamp — Daleton,bootcamp,Photography,Tanta,False,published,259.92,59.8,0.2876,28.8%,0.3083,0.0,73
+7,Python Meetup — East Lucaston,meetup,Python,Cairo,False,published,0.0,27.5,0.5668,56.7%,0.5252,1.0,74
+153,Python Bootcamp — South Jeffrey,bootcamp,Python,Cairo,False,published,0.0,58.3,0.5589,55.9%,0.4973,1.0,74
+4,Web Dev Meetup — South David,meetup,Web Dev,Hurghada,False,published,0.0,39.4,0.5316,53.2%,0.476,1.0,74
+848,Web Dev Workshop — North Bethanybury,workshop,Web Dev,Cairo,False,published,0.0,46.1,0.5139,51.4%,0.4508,1.0,74
+736,AI Meetup — Port Kimberly,meetup,AI,Cairo,False,published,435.84,25.4,0.4616,46.2%,0.4006,1.0,74
+988,Marketing Meetup — New Tylerfurt,meetup,Marketing,Hurghada,True,published,477.84,30.1,0.5202,52.0%,0.6042,0.0,75
+987,Web Dev Bootcamp — Charleston,bootcamp,Web Dev,Hurghada,False,published,315.64,54.9,0.3899,39.0%,0.4336,0.0,75
+491,Cybersecurity Conference — East Leonard,conference,Cybersecurity,Luxor,True,published,0.0,46.2,0.3647,36.5%,0.3632,0.3333,75
+252,Marketing Meetup — Lake Angela,meetup,Marketing,Hurghada,False,published,166.63,67.0,0.3497,35.0%,0.3783,0.0,75
+734,Art Workshop — Reedfort,workshop,Art,Hurghada,False,published,402.6,77.5,0.3482,34.8%,0.3247,0.3333,75
+828,Marketing Bootcamp — Robertfurt,bootcamp,Marketing,Aswan,False,published,99.1,50.2,0.6371,63.7%,0.6411,0.6667,76
+743,Marketing Workshop — Horneland,workshop,Marketing,Giza,True,published,0.0,54.3,0.5835,58.4%,0.5292,1.0,76
+200,Cybersecurity Workshop — East Franciscostad,workshop,Cybersecurity,Aswan,False,published,216.07,58.2,0.4014,40.1%,0.3089,1.0,76
+194,Cybersecurity Workshop — West Christopherview,workshop,Cybersecurity,Giza,True,published,0.0,53.0,0.3539,35.4%,0.2552,1.0,76
+748,Web Dev Workshop — North Patriciamouth,workshop,Web Dev,Aswan,False,published,452.44,80.0,0.1331,13.3%,0.3092,1.0,76
+591,Web Dev Workshop — Lake Johnbury,workshop,Web Dev,Cairo,False,published,0.0,84.5,0.4955,49.6%,0.3419,0.4368,77
+756,Design Workshop — North Patrickbury,workshop,Design,Cairo,False,published,159.85,61.3,0.4925,49.3%,0.4013,0.7209,77
+57,Design Conference — South Alexandrabury,conference,Design,Cairo,True,published,478.93,77.3,0.4717,47.2%,0.344,0.3903,77
+481,Web Dev Workshop — Tiffanyville,workshop,Web Dev,Cairo,False,published,0.0,51.2,0.4716,47.2%,0.4371,0.5738,77
+179,AI Workshop — Port Kristina,workshop,AI,Cairo,False,published,328.86,79.7,0.4608,46.1%,0.3589,0.1062,77
+594,Art Workshop — West Richardberg,workshop,Art,Cairo,True,published,0.0,60.3,0.3353,33.5%,0.365,0.0,78
+250,Art Conference — Yuberg,conference,Art,Cairo,False,published,132.2,67.3,0.3026,30.3%,0.3218,0.0,78
+496,Finance Bootcamp — Grayhaven,bootcamp,Finance,Cairo,False,published,302.69,68.7,0.157,15.7%,0.5867,0.0,78
+665,Python Workshop — South Stephaniemouth,workshop,Python,Cairo,False,published,419.02,77.2,0.107,10.7%,0.3271,0.0,78
+995,Python Workshop — Lake Jon,workshop,Python,Cairo,False,published,228.34,89.1,0.1068,10.7%,0.2977,0.0,78
+767,Data Science Workshop — South Marcus,workshop,Data Science,Hurghada,False,published,0.0,87.8,0.5386,53.9%,0.5397,0.3812,79
+666,Data Science Conference — Gonzalezborough,conference,Data Science,Hurghada,False,published,0.0,47.5,0.5314,53.1%,0.5726,0.254,79
+786,Design Workshop — Mayshaven,workshop,Design,Hurghada,True,published,0.0,44.6,0.4136,41.4%,0.388,0.5873,79
+632,Design Conference — Port Lindsayfurt,conference,Design,Hurghada,False,published,0.0,41.3,0.4042,40.4%,0.3647,0.69,79
+206,Python Workshop — Susanton,workshop,Python,Hurghada,False,published,0.0,83.7,0.3582,35.8%,0.3438,0.2534,79
+769,Music Bootcamp — Kathleenton,bootcamp,Music,Giza,True,published,408.04,52.2,0.5091,50.9%,0.5803,0.0077,80
+247,Health Bootcamp — Port Melissaborough,bootcamp,Health,Hurghada,False,published,333.75,56.3,0.4411,44.1%,0.4514,0.0052,80
+196,Music Bootcamp — Richardborough,bootcamp,Music,Luxor,True,published,0.0,98.3,0.4029,40.3%,0.1928,0.0126,80
+622,Health Bootcamp — New Tylerborough,bootcamp,Health,Mansoura,True,published,173.22,56.4,0.3532,35.3%,0.3082,0.0077,80
+944,Cybersecurity Workshop — Johnsonfort,workshop,Cybersecurity,Mansoura,False,published,371.06,89.9,0.1504,15.0%,0.2855,0.3386,80
+602,Health Meetup — South Lawrencebury,meetup,Health,Hurghada,True,published,0.0,24.9,0.4845,48.5%,0.5192,0.3334,81
+456,Health Workshop — East Jessicachester,workshop,Health,Hurghada,False,published,239.52,44.6,0.4307,43.1%,0.4431,0.3334,81
+375,Blockchain Workshop — Peterburgh,workshop,Blockchain,Hurghada,False,published,252.53,88.5,0.4235,42.3%,0.4077,0.3367,81
+27,Data Science Bootcamp — Port Matthew,bootcamp,Data Science,Hurghada,False,published,496.04,57.2,0.3905,39.1%,0.3872,0.3352,81
+666,Data Science Conference — Gonzalezborough,conference,Data Science,Hurghada,False,published,0.0,47.5,0.3861,38.6%,0.3878,0.3351,81
+61,Web Dev Bootcamp — New Bryce,bootcamp,Web Dev,Giza,True,published,225.51,52.5,0.5501,55.0%,0.5673,0.6667,82
+759,Data Science Conference — Williamschester,conference,Data Science,Tanta,False,published,100.64,35.0,0.5189,51.9%,0.5395,0.3333,82
+253,Business Conference — Dunnport,conference,Business,Aswan,False,published,355.56,43.0,0.4854,48.5%,0.4456,1.0,82
+617,Finance Workshop — Davidchester,workshop,Finance,Tanta,False,published,199.68,83.9,0.4393,43.9%,0.431,1.0,82
+765,Music Conference — Vargaschester,conference,Music,Tanta,True,published,0.0,73.2,0.4295,43.0%,0.3983,0.9999,82
+200,Cybersecurity Workshop — East Franciscostad,workshop,Cybersecurity,Aswan,False,published,216.07,58.2,0.3542,35.4%,0.323,0.4831,83
+280,Photography Workshop — Jamesfurt,workshop,Photography,Aswan,False,published,0.0,87.1,0.3508,35.1%,0.3221,0.3333,83
+626,Music Bootcamp — Martinside,bootcamp,Music,Aswan,False,published,255.17,85.2,0.3476,34.8%,0.3193,0.3333,83
+898,Health Bootcamp — Port Josephstad,bootcamp,Health,Aswan,False,published,165.64,88.6,0.3417,34.2%,0.3103,0.3333,83
+950,Cybersecurity Workshop — Jackiefort,workshop,Cybersecurity,Alexandria,False,published,85.99,77.8,0.3325,33.2%,0.3057,0.3333,83
+413,Business Meetup — Annemouth,meetup,Business,Hurghada,False,published,430.93,24.0,0.4794,47.9%,0.5103,0.3578,84
+304,Art Workshop — Cainmouth,workshop,Art,Alexandria,False,published,160.45,47.1,0.4763,47.6%,0.4609,0.5914,84
+312,Python Bootcamp — Johnsonview,bootcamp,Python,Aswan,True,published,220.92,54.7,0.3873,38.7%,0.3499,0.5914,84
+366,Design Bootcamp — South Sharon,bootcamp,Design,Hurghada,False,published,200.49,61.8,0.3864,38.6%,0.3207,0.7667,84
+264,Business Conference — East Alexanderville,conference,Business,Hurghada,False,published,118.19,40.1,0.3772,37.7%,0.32,0.7859,84
+508,Finance Bootcamp — Ginamouth,bootcamp,Finance,Hurghada,False,published,287.52,63.3,0.4842,48.4%,0.4049,1.0,85
+375,Blockchain Workshop — Peterburgh,workshop,Blockchain,Hurghada,False,published,252.53,88.5,0.4045,40.5%,0.34,0.6667,85
+261,Blockchain Workshop — East Mitchellfort,workshop,Blockchain,Hurghada,False,published,0.0,62.1,0.3953,39.5%,0.3069,0.9449,85
+485,Finance Bootcamp — Peckchester,bootcamp,Finance,Hurghada,False,published,0.0,53.8,0.3622,36.2%,0.3102,0.6667,85
+206,Python Workshop — Susanton,workshop,Python,Hurghada,False,published,0.0,83.7,0.1347,13.5%,0.3081,1.0,85
+80,Cybersecurity Workshop — South Andrew,workshop,Cybersecurity,Mansoura,False,published,106.92,83.9,0.3729,37.3%,0.3958,0.0001,86
+953,Cybersecurity Workshop — North Gary,workshop,Cybersecurity,Alexandria,False,published,0.0,45.5,0.356,35.6%,0.3987,0.0001,86
+136,Business Conference — Tammyhaven,conference,Business,Luxor,False,published,0.0,32.7,0.3021,30.2%,0.3418,0.0001,86
+317,Business Meetup — Nguyentown,meetup,Business,Luxor,False,published,178.9,35.1,0.2711,27.1%,0.3033,0.0,86
+482,Blockchain Bootcamp — Gabrielmouth,bootcamp,Blockchain,Giza,False,published,405.08,58.3,0.1125,11.3%,0.3989,0.0001,86
+418,Music Conference — South Lorimouth,conference,Music,Tanta,False,published,305.82,41.4,0.5563,55.6%,0.657,0.3324,87
+792,Finance Conference — West Curtis,conference,Finance,Aswan,False,published,423.89,73.4,0.4679,46.8%,0.314,0.663,87
+765,Music Conference — Vargaschester,conference,Music,Tanta,True,published,0.0,73.2,0.4534,45.3%,0.3426,0.3306,87
+617,Finance Workshop — Davidchester,workshop,Finance,Tanta,False,published,199.68,83.9,0.425,42.5%,0.2974,0.0018,87
+57,Design Conference — South Alexandrabury,conference,Design,Cairo,True,published,478.93,77.3,0.3609,36.1%,0.2242,0.0018,87
+628,Marketing Workshop — Alicialand,workshop,Marketing,Cairo,False,published,0.0,56.7,0.4492,44.9%,0.4602,0.0217,88
+710,Marketing Workshop — Stephenport,workshop,Marketing,Tanta,True,published,0.0,58.0,0.4405,44.0%,0.4395,0.0246,88
+179,AI Workshop — Port Kristina,workshop,AI,Cairo,False,published,328.86,79.7,0.4338,43.4%,0.3296,0.0127,88
+713,AI Meetup — Lisamouth,meetup,AI,Hurghada,False,published,0.0,59.0,0.4045,40.4%,0.3275,0.3434,88
+995,Python Workshop — Lake Jon,workshop,Python,Cairo,False,published,228.34,89.1,0.1504,15.0%,0.2908,0.3402,88
+716,Design Bootcamp — Matthewville,bootcamp,Design,Aswan,True,published,100.07,67.6,0.4173,41.7%,0.4587,0.0,89
+341,Marketing Meetup — South Lisa,meetup,Marketing,Giza,False,published,0.0,61.3,0.3797,38.0%,0.372,0.3333,89
+293,Design Workshop — Lake Casey,workshop,Design,Giza,False,published,96.57,86.4,0.3544,35.4%,0.3268,0.3333,89
+999,Business Workshop — Martineztown,workshop,Business,Giza,False,published,270.64,85.8,0.3259,32.6%,0.3385,0.0,89
+770,Business Bootcamp — Robertburgh,bootcamp,Business,Giza,False,published,285.11,53.4,0.3121,31.2%,0.2959,0.3333,89
+391,Health Conference — Conniebury,conference,Health,Tanta,False,published,298.76,47.8,0.5908,59.1%,0.5418,0.9999,90
+745,Python Bootcamp — Cuevaschester,bootcamp,Python,Aswan,True,published,217.86,89.1,0.5298,53.0%,0.4441,1.0,90
+751,Web Dev Conference — New Brian,conference,Web Dev,Tanta,True,published,59.9,67.2,0.492,49.2%,0.412,1.0,90
+364,Art Bootcamp — North Michael,bootcamp,Art,Tanta,False,published,0.0,64.3,0.4783,47.8%,0.3973,1.0,90
+875,Art Workshop — Parkside,workshop,Art,Tanta,False,published,0.0,52.6,0.4667,46.7%,0.3908,0.9972,90
+751,Web Dev Conference — New Brian,conference,Web Dev,Tanta,True,published,59.9,67.2,0.5117,51.2%,0.5264,0.3333,91
+351,Photography Bootcamp — Daleton,bootcamp,Photography,Tanta,False,published,259.92,59.8,0.3987,39.9%,0.3956,0.3333,91
+96,Music Workshop — Petersonview,workshop,Music,Tanta,False,published,100.8,52.5,0.3924,39.2%,0.3926,0.3333,91
+959,Web Dev Bootcamp — North Casey,bootcamp,Web Dev,Cairo,True,published,0.0,63.7,0.3874,38.7%,0.3798,0.3333,91
+765,Music Conference — Vargaschester,conference,Music,Tanta,True,published,0.0,73.2,0.3683,36.8%,0.3968,0.0,91
+61,Web Dev Bootcamp — New Bryce,bootcamp,Web Dev,Giza,True,published,225.51,52.5,0.4064,40.6%,0.4093,0.3333,92
+751,Web Dev Conference — New Brian,conference,Web Dev,Tanta,True,published,59.9,67.2,0.4005,40.0%,0.3934,0.3333,92
+45,Business Bootcamp — Port Nathanshire,bootcamp,Business,Tanta,False,published,89.11,55.4,0.3641,36.4%,0.3569,0.3333,92
+693,Python Workshop — Freyside,workshop,Python,Hurghada,True,published,417.11,53.8,0.3229,32.3%,0.3086,0.3333,92
+533,Python Meetup — Melendezfort,meetup,Python,Tanta,True,published,0.0,29.6,0.3167,31.7%,0.3157,0.3333,92
+127,Music Conference — Port Alexis,conference,Music,Mansoura,True,published,50.55,38.1,0.7937,79.4%,0.7903,0.9997,93
+344,Blockchain Bootcamp — Joshuashire,bootcamp,Blockchain,Mansoura,False,published,465.65,88.2,0.436,43.6%,0.3324,0.9997,93
+294,Music Conference — Rickyland,conference,Music,Mansoura,False,published,0.0,41.1,0.4324,43.2%,0.3564,0.9997,93
+145,Blockchain Workshop — South David,workshop,Blockchain,Mansoura,False,published,0.0,79.7,0.4312,43.1%,0.3318,0.9997,93
+151,AI Conference — Charlestown,conference,AI,Tanta,False,published,393.05,72.5,0.4073,40.7%,0.3075,0.9997,93
+186,Marketing Conference — South Alexisberg,conference,Marketing,Tanta,False,published,84.15,76.9,0.5442,54.4%,0.514,0.6667,94
+755,Marketing Meetup — Hoganland,meetup,Marketing,Aswan,False,published,279.83,26.0,0.506,50.6%,0.4988,0.6667,94
+868,Finance Meetup — East Loriburgh,meetup,Finance,Alexandria,False,published,170.0,59.3,0.3491,34.9%,0.3139,0.5,94
+287,Finance Conference — Whitechester,conference,Finance,Tanta,False,published,0.0,71.1,0.3482,34.8%,0.3285,0.3333,94
+172,Photography Conference — Lake Shirley,conference,Photography,Tanta,False,published,275.05,33.5,0.3201,32.0%,0.3173,0.3333,94
+769,Music Bootcamp — Kathleenton,bootcamp,Music,Giza,True,published,408.04,52.2,0.4412,44.1%,0.4284,0.5,95
+782,Music Meetup — Spencerchester,meetup,Music,Luxor,True,published,339.58,61.3,0.4096,41.0%,0.4078,0.3333,95
+459,Art Meetup — Cisnerosside,meetup,Art,Tanta,True,published,289.87,61.3,0.3803,38.0%,0.3501,0.5,95
+891,Health Meetup — Castillostad,meetup,Health,Tanta,True,published,0.0,31.4,0.368,36.8%,0.3305,0.6667,95
+230,Health Meetup — West Gregory,meetup,Health,Tanta,True,published,305.68,59.8,0.3662,36.6%,0.3569,0.3333,95
+959,Web Dev Bootcamp — North Casey,bootcamp,Web Dev,Cairo,True,published,0.0,63.7,0.5456,54.6%,0.5614,0.3899,96
+196,Music Bootcamp — Richardborough,bootcamp,Music,Luxor,True,published,0.0,98.3,0.4977,49.8%,0.4834,0.3899,96
+130,Web Dev Meetup — New Katieshire,meetup,Web Dev,Luxor,False,published,0.0,25.0,0.4965,49.7%,0.51,0.5056,96
+722,Music Bootcamp — Brandonborough,bootcamp,Music,Luxor,True,published,0.0,64.8,0.3277,32.8%,0.3419,0.0829,96
+128,Blockchain Conference — West Jeanneview,conference,Blockchain,Luxor,False,published,258.93,66.5,0.138,13.8%,0.4529,0.3533,96
+594,Art Workshop — West Richardberg,workshop,Art,Cairo,True,published,0.0,60.3,0.5233,52.3%,0.5899,0.0,97
+639,Data Science Meetup — South Staceyview,meetup,Data Science,Aswan,True,published,276.06,32.1,0.458,45.8%,0.5286,0.0,97
+352,Data Science Conference — Christinafurt,conference,Data Science,Aswan,True,published,400.17,68.1,0.449,44.9%,0.4054,0.6667,97
+855,Art Bootcamp — Harrellmouth,bootcamp,Art,Aswan,False,published,0.0,64.1,0.2868,28.7%,0.3047,0.0,97
+626,Music Bootcamp — Martinside,bootcamp,Music,Aswan,False,published,255.17,85.2,0.1277,12.8%,0.4071,0.0,97
+622,Health Bootcamp — New Tylerborough,bootcamp,Health,Mansoura,True,published,173.22,56.4,0.3891,38.9%,0.3409,0.6656,98
+88,Health Conference — Adamton,conference,Health,Mansoura,True,published,0.0,36.0,0.3796,38.0%,0.3413,0.6687,98
+166,Marketing Workshop — Angelaport,workshop,Marketing,Hurghada,False,published,335.87,92.4,0.153,15.3%,0.4648,0.3374,98
+474,Design Bootcamp — East Brandystad,bootcamp,Design,Mansoura,False,published,375.02,84.7,0.1331,13.3%,0.3434,0.6656,98
+883,Data Science Workshop — Smithshire,workshop,Data Science,Mansoura,False,published,0.0,83.7,0.1295,13.0%,0.4186,0.0061,98
+626,Music Bootcamp — Martinside,bootcamp,Music,Aswan,False,published,255.17,85.2,0.5196,52.0%,0.4796,0.6667,99
+555,Music Meetup — Laurahaven,meetup,Music,Giza,False,published,481.35,69.4,0.483,48.3%,0.4908,0.3334,99
+27,Data Science Bootcamp — Port Matthew,bootcamp,Data Science,Hurghada,False,published,496.04,57.2,0.4515,45.1%,0.4603,0.3334,99
+666,Data Science Conference — Gonzalezborough,conference,Data Science,Hurghada,False,published,0.0,47.5,0.4473,44.7%,0.4612,0.3334,99
+375,Blockchain Workshop — Peterburgh,workshop,Blockchain,Hurghada,False,published,252.53,88.5,0.1459,14.6%,0.4411,0.3333,99
+11,Finance Conference — West Karastad,conference,Finance,Giza,True,published,0.0,37.3,0.4864,48.6%,0.514,0.3336,100
+843,Art Bootcamp — Hendersonfurt,bootcamp,Art,Giza,False,published,262.68,93.6,0.3745,37.4%,0.3465,0.3333,100
+86,Finance Workshop — Hodgeborough,workshop,Finance,Giza,False,published,0.0,54.4,0.3697,37.0%,0.3415,0.5003,100
+679,Art Bootcamp — East Michelletown,bootcamp,Art,Giza,False,published,0.0,63.1,0.3411,34.1%,0.3247,0.3336,100
+555,Music Meetup — Laurahaven,meetup,Music,Giza,False,published,481.35,69.4,0.3295,33.0%,0.3072,0.3333,100
